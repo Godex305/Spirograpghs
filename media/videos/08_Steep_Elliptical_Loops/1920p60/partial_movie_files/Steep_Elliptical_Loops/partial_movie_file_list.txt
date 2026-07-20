@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/08_Steep_Elliptical_Loops/1920p60/partial_movie_files/Steep_Elliptical_Loops/2910253704_3662786731_414246491.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/08_Steep_Elliptical_Loops/1920p60/partial_movie_files/Steep_Elliptical_Loops/732045285_1426877369_666650337.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/08_Steep_Elliptical_Loops/1920p60/partial_movie_files/Steep_Elliptical_Loops/732045285_2539685891_2065228453.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/08_Steep_Elliptical_Loops/1920p60/partial_movie_files/Steep_Elliptical_Loops/732045285_117168852_3561211786.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/08_Steep_Elliptical_Loops/1920p60/partial_movie_files/Steep_Elliptical_Loops/732045285_254745898_2358810818.mp4'

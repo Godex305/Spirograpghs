@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1920p60/partial_movie_files/Astroid/2910253704_2232670705_2889562346.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1920p60/partial_movie_files/Astroid/732045285_325471361_3844576289.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1920p60/partial_movie_files/Astroid/732045285_2608236573_3847093755.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1920p60/partial_movie_files/Astroid/732045285_117168852_64353860.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1920p60/partial_movie_files/Astroid/732045285_107055847_2358810818.mp4'

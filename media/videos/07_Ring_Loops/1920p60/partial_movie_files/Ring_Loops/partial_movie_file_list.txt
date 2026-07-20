@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/07_Ring_Loops/1920p60/partial_movie_files/Ring_Loops/2910253704_2964182331_304081919.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/07_Ring_Loops/1920p60/partial_movie_files/Ring_Loops/732045285_1394498889_1104293055.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/07_Ring_Loops/1920p60/partial_movie_files/Ring_Loops/732045285_3258222124_2785092136.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/07_Ring_Loops/1920p60/partial_movie_files/Ring_Loops/732045285_117168852_3395972771.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/07_Ring_Loops/1920p60/partial_movie_files/Ring_Loops/732045285_1375881455_2358810818.mp4'

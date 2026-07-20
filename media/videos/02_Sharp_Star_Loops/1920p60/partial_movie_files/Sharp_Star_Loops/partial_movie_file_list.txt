@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/02_Sharp_Star_Loops/1920p60/partial_movie_files/Sharp_Star_loops/2910253704_695627137_756765011.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/02_Sharp_Star_Loops/1920p60/partial_movie_files/Sharp_Star_loops/732045285_2027952526_2125256604.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/02_Sharp_Star_Loops/1920p60/partial_movie_files/Sharp_Star_loops/732045285_1484002868_2355831941.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/02_Sharp_Star_Loops/1920p60/partial_movie_files/Sharp_Star_loops/732045285_117168852_2423165004.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/02_Sharp_Star_Loops/1920p60/partial_movie_files/Sharp_Star_loops/732045285_869189401_2358810818.mp4'

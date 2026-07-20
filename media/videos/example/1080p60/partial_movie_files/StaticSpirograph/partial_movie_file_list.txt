@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/example/1080p60/partial_movie_files/StaticSpirograph/3581103318_2147101720_1078790985.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/example/1080p60/partial_movie_files/StaticSpirograph/2482139977_819458715_1807547402.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/example/1080p60/partial_movie_files/StaticSpirograph/2482139977_2814515479_3745193143.mp4'

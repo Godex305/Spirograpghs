@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/Classic_Spirograph/1920p60/partial_movie_files/Title/2910253704_2547255848_1287446986.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/Classic_Spirograph/1920p60/partial_movie_files/Title/732045285_4020877969_2495638909.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/Classic_Spirograph/1920p60/partial_movie_files/Title/732045285_177880593_2810321842.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/Classic_Spirograph/1920p60/partial_movie_files/Title/732045285_117168852_3571092805.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/Classic_Spirograph/1920p60/partial_movie_files/Title/732045285_1382703603_2358810818.mp4'

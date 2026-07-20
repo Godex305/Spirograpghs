@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1080p60/partial_movie_files/Astroid/3581103318_2147101720_2851585898.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1080p60/partial_movie_files/Astroid/2482139977_1353868357_1807547402.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/03_Astroid/1080p60/partial_movie_files/Astroid/2482139977_795951687_3745193143.mp4'

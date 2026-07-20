@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/11_Triangular_Loops/1920p60/partial_movie_files/Triangular_Loops/2910253704_2688479776_3293296460.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/11_Triangular_Loops/1920p60/partial_movie_files/Triangular_Loops/732045285_155840105_3374803791.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/11_Triangular_Loops/1920p60/partial_movie_files/Triangular_Loops/732045285_4020693755_2330322937.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/11_Triangular_Loops/1920p60/partial_movie_files/Triangular_Loops/732045285_117168852_2917162164.mp4'
+file 'file:/Users/godex305/manimations/Spirograpghs/media/videos/11_Triangular_Loops/1920p60/partial_movie_files/Triangular_Loops/732045285_3532455390_2358810818.mp4'
